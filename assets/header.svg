@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2D20"/>
+      <stop offset="100%" stop-color="#4E56A6"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle;animation:f 1.2s ease-out both}
+      .n{font-size:52px;font-weight:700}
+      .d{font-size:20px;font-weight:500;animation-delay:.5s}
+      @keyframes f{from{opacity:0}to{opacity:1}}
+    </style>
+  </defs>
+  <path fill="url(#g)" d="M0,0 H1200 V160 C1000,210 800,120 600,160 C400,200 200,120 0,160 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,0 H1200 V160 C1000,210 800,120 600,160 C400,200 200,120 0,160 Z;
+              M0,0 H1200 V160 C1000,120 800,200 600,160 C400,120 200,200 0,160 Z;
+              M0,0 H1200 V160 C1000,210 800,120 600,160 C400,200 200,120 0,160 Z"/>
+  </path>
+  <text class="t n" x="600" y="85">Youssef Hagag</text>
+  <text class="t d" x="600" y="125">Backend Software Engineer · PHP &amp; Laravel</text>
+</svg>
