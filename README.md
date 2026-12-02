@@ -142,7 +142,7 @@ class YoussefHagag extends BackendEngineer
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Yossif-Hagag&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yossif-Hagag&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="170" alt="Top languages"/>
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="170" alt="Top languages"/>
 </p>
 
 <!-- Contribution snake (generated daily by .github/workflows/snake.yml) -->
