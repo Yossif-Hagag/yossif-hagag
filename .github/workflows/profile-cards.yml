@@ -14,9 +14,8 @@ jobs:
     steps:
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
-          # GITHUB_TOKEN sees public repos only.
-          # For private repos use a PAT with `repo` scope (e.g. the one your metrics workflow uses).
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # PAT (classic) with scopes: repo, read:user
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: main
